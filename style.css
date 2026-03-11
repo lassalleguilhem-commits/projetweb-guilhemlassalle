@@ -1,0 +1,169 @@
+/* Supprime les marges par défaut */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Bande moderne en haut */
+header {
+    background: linear-gradient(90deg, #458bc4, #7be4fe); /* Dégradé horizontal */
+    padding: 10px 0;       /* Hauteur fine */
+    text-align: center;
+    border-radius: 0 0 15px 15px; /* Coins arrondis en bas */
+    margin: 10px;           /* Petit espace autour si tu veux */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Ombre subtile */
+}
+
+/* Titre dans la bande */
+header h1 {
+    color: white;
+    margin: 0;
+    font-size: 3.1em;
+    font-weight: 600;
+}
+
+
+presentation {
+    
+color:white
+}
+
+body{
+
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+color:#333;
+
+}
+
+header{
+
+text-align:center;
+padding:40px;
+
+}
+
+nav{
+
+margin-top:10px;
+
+}
+
+nav a{
+
+margin:10px;
+text-decoration:none;
+color:#327099;
+font-weight:bold;
+
+}
+
+.menu{
+
+display:flex;
+justify-content:center;
+gap:40px;
+
+}
+
+.card{
+
+background:white;
+width:250px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.contact-section{
+
+margin-top:50px;
+display:flex;
+justify-content:center;
+
+}
+
+.contact-card{
+
+background:#39a4d6;
+color:white;
+padding:25px;
+border-radius:15px;
+cursor:pointer;
+
+}
+
+main{
+
+width:70%;
+margin:auto;
+margin-top:40px;
+
+}
+
+.bloc{
+
+background:white;
+padding:20px;
+margin-bottom:30px;
+border-radius:15px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+
+}
+
+.projet{
+
+background:white;
+padding:20px;
+margin-bottom:30px;
+border-radius:15px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+
+}
+
+img{
+
+width:200px;
+
+}
+
+.reseaux a{
+
+background:#2b80b1;
+color:white;
+padding:10px;
+margin:10px;
+border-radius:10px;
+text-decoration:none;
+
+}
+
+form{
+
+display:flex;
+flex-direction:column;
+gap:10px;
+
+}
+
+button{
+
+background:#329ab9;
+color:white;
+padding:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+
+}
